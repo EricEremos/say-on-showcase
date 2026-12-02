@@ -1,74 +1,42 @@
-<h1 align="center">Say-On 사연</h1>
+<a href="https://say-on.vercel.app"><img src="assets/say-on-hero-20261203.png" width="100%" alt="Say-On 사연. Pick a card. Every choice has a story. Beside the headline, a phone shows an Icebreaker round on the linen table: a dated film print asking 최근에 새로 배운 게 있나요? 하나 들려주세요. (Have you learned something new lately? Tell us one.)"></a>
 
-<p align="center">
-  <b>Every choice has a story.</b><br>
-  A card game for talking. One table, one question, the whole room.
-</p>
+<p align="center"><b>A Korean conversation game for any group, played around one shared table.<br>Open a room, pick a card, and let the story behind each choice start the talk.</b></p>
 
-<p align="center">
-  <a href="https://say-on.vercel.app"><b>Play in your browser →</b></a><br>
-  <sub>No install, no sign-up. Best with two or more phones in the same room.</sub>
-</p>
+<p align="center"><a href="https://say-on.vercel.app"><b>Play in your browser →</b></a> · <a href="assets/say-on-film-20261203.mp4">Watch the 17-second film</a> · <a href="assets/say-on-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/say-on-poster-20261203.png">Poster</a></p>
 
-<p align="center"><a href="assets/say-on-promo-20261114.mp4"><img src="assets/say-on-promo-20261114.gif" alt="Say-On film at the app's own table, with the line on the wooden rail below it: three face-down cards, pick one; the card lifts, travels to the centre and turns over into a photo print asking about the most recent thing you tried for the first time, and the turn timer starts; the chat opens with one person's story; a balance card, a side picked and the room's counts appear. It ends on Say-On 사연: One table. One question. The whole room." width="100%"></a></p>
+<p align="center"><a href="assets/say-on-film-20261203.mp4"><img src="assets/say-on-teaser-20261203.gif" width="100%" alt="Six seconds of the film: an Icebreaker round on a phone. The film print card is ringed, then the next card turns over with a new question."></a></p>
 
-<p align="center"><sub>The app's newest screens (5 November 2026), recorded in a local run with no backend: the lobby and the app's own sample room. No live room was opened. Play it in your browser at say-on.vercel.app.</sub><br><a href="assets/say-on-promo-20261114.mp4">Watch the full film</a> · <a href="assets/say-on-promo-20261114-poster.png">Still frame</a> · <a href="assets/say-on-promo-20261114-manifest.json">Capture details</a></p>
+**사연** is the story behind a choice, the kind you tell when someone asks *why*. **Say on** means *keep talking*.
 
-**사연** is the story behind a choice—the kind you tell when someone asks *why*. **Say on** means *keep talking*.
+## Bring everyone in
 
-Say-On gives the people around a table something to start with. Pick a question, hear an unexpected answer and follow the conversation wherever it goes. There is no feed, score or winner.
+<img src="assets/say-on-feature-1-20261203.png" width="100%" alt="Bring everyone in. Two phones: the lobby asking 어떤 이야기부터 시작할까요? with an eight-digit invite code and the list of open rooms, and the 새 방 만들기 sheet for naming a room and yourself.">
 
-## Bring everyone to the same table
+Rooms can be listed for anyone to join or kept private behind a password, and a room that sits idle for fifteen minutes closes on its own.
 
-<p align="center">
-  <a href="https://say-on.vercel.app"><img src="assets/sayon-lobby-20261114.png" width="860" alt="Say-On's lobby on its linen table: 어떤 이야기부터 시작할까요? An eight-digit invite code, 방 만들기 to make a room, a 20-second guide, and the list of rooms you can join."></a>
-</p>
+## Tell a story · 아이스브레이크
 
-One person opens a room and shares its invite code. Everyone else joins from their own phone, or chooses a room from the list. The host can add a 4 to 12 digit password; a quiet room clears itself away after 15 minutes.
+<img src="assets/say-on-feature-2-20261203.png" width="100%" alt="Tell a story. Two Icebreaker rounds, each a dated film print with a question: 최근에 새로 배운 게 있나요? and 좀비 세상이 시작되기 전, 준비할 시간이 20분 있다면 가장 먼저 뭘 챙길 건가요?">
 
-## Pick a card. Give it a moment.
+The current speaker gets a few minutes; when the story is told, the host turns the table to the next person. A small question is often enough: *what was the last thing you tried for the first time?*
 
-Three cards arrive on the table. The person whose turn it is picks one, and it opens for everyone at the same moment. What happens next depends on the deck.
+## Choose a side · 밸런스 게임
 
-### Tell a story · 아이스브레이크
+<img src="assets/say-on-feature-3-20261203.png" width="100%" alt="Choose a side. A Balance round, 마음에 드는 이야기가 연재 중이라면? (If a story you love is still being serialised?), with two illustrated choices: before the votes are in, and after, three votes to two.">
 
-<p align="center">
-  <img src="assets/sayon-icebreaker-20261114.png" width="860" alt="The Icebreaker in a room: 내 차례, with 1:42 left on the turn, and the opened card as a dated film print asking 가장 최근에 처음 해 본 일은 뭐예요? (What was the last thing you tried for the first time?)">
-</p>
-
-17 open questions, each with a photograph and the date it was opened. The current speaker has a few minutes to answer before the host moves on. A small question—*What was the last thing you tried for the first time?*—can lead somewhere no one expected.
-
-### Choose a side · 밸런스 게임
-
-<p align="center">
-  <img src="assets/sayon-balance-20261114.png" width="860" alt="A Balance card: 계획 없는 하루가 생겼다면? (A day with no plans?) Two illustrated choices, decide one place and improvise the rest, or plan three things to do; the chosen side is outlined and the room's counts appear under each.">
-</p>
-
-60 everyday dilemmas, illustrated with 120 objects. Everyone chooses privately; the votes stay hidden until the last person answers. Both cards then turn over and the count appears. The result starts the conversation: *Why that one?*
-
-## Keep the conversation close
-
-<p align="center">
-  <img src="assets/sayon-chat-20261114.png" width="380" alt="The room chat, open over the question: 대화 1. 민지: 저는 요즘 빵 굽는 걸 처음 배워 봤어요. (I just learned to bake bread for the first time.) A field to send a message.">
-</p>
-
-Tap **대화** to open the chat without leaving the question. Messages appear like slips of paper passed across the table, and an unread count lets you know when someone has added something.
+The two choices are illustrated with 120 objects in all. When the count appears, the real game begins: *why that one?* A room chat opens beside the question when the table wants it.
 
 ## The thought behind the table
 
-The wooden surface, film prints and illustrated choices give each round something tangible to gather around. Synchronized turns keep the group on the same question; hidden votes let each person make their own choice before seeing the room's answer.
-
-I designed Say-On in Figma and built it with React and Supabase Realtime. This showcase follows the interaction from joining a room to revealing a choice, so you can see how the visual decisions and the multiplayer behaviour work together.
-
-<p align="center">
-  <a href="https://say-on.vercel.app"><b>Start a conversation →</b></a>
-</p>
+The linen surface, film prints and illustrated choices give each round something to gather around. Synchronised turns keep the group on the same question; hidden votes let each person choose before seeing the room's answer. I designed Say-On in Figma and built it with React and Supabase Realtime.
 
 <details>
-<summary>About the screens and source</summary>
+<summary>About the film and the pictures</summary>
 
-The screens and the film on this page come from the app's newest interface (5 November 2026), run locally on 14 November 2026 with no backend: the lobby, and the app's own sample rooms (하늘, 민지, 지수) that it ships for design checks. The card journey, the chat and the vote in the film are the app's own motion, recorded. The source code is private.
+Every screen on this page is Say-On's own interface from its newest code (17 November 2026), run on this Mac with no backend connected: the lobby and room sheet as the app draws them, and its own game table rendered with the sample room the project uses for design checks. No live room was opened and no player data is shown. The film adds the paper ground, the type, a cursor and amber rings; its sound is synthesized for this film. Rendered 3 December 2026. The source code is private.
 
 </details>
 
-<p align="center"><sub>Designed and built by <a href="https://github.com/EricEremos">EricEremos</a>.</sub></p>
+---
+
+[More projects by Hyunjun (Eric) Kim](https://github.com/EricEremos) · [Portfolio](https://eric-kim.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/ericmos/)
