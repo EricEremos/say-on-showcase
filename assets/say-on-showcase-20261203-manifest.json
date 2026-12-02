@@ -15,12 +15,12 @@
    "sha256": "3430d6396c0bb7931aa6fe6d26217ce5e893ddb64b8ec5c8a958c13b0ee0c00c"
   },
   "say-on-film-20261203-9x16.mp4": {
-   "bytes": 3650695,
-   "sha256": "1c8bf904c2b7bdcdd507e037dbc74ff54e475415aa4c4442c4ba526482e7e9dd"
+   "bytes": 3638763,
+   "sha256": "8beefbf1be3bf65257ba63e4feff24513d4b5f0acedfa321c360b6beb2e2c45e"
   },
   "say-on-film-20261203.mp4": {
-   "bytes": 3684775,
-   "sha256": "a11c1e0b7afa1825161326bc355ae8c3bf7c4becc352678eeac9b306934d3edf"
+   "bytes": 3680359,
+   "sha256": "edaa2037512a04b43c805015b61259c4b3fb4555fb6ade9c5404f89982bbeb84"
   },
   "say-on-hero-20261203.png": {
    "bytes": 291359,
@@ -34,9 +34,13 @@
    "bytes": 1959094,
    "sha256": "8c79f55922d8127b18c68572b5c6e6cbc869a574ea851d6c3fc9c7d0c17e68dd"
   },
+  "say-on-showcase-20261203-manifest.json": {
+   "bytes": 1505,
+   "sha256": "96176834a7007674a0ac44b907ad76fc0f170a5bf2273814519b24637545ecab"
+  },
   "say-on-teaser-20261203.gif": {
-   "bytes": 1599734,
-   "sha256": "28fed4bb5c0f9b7c075304a9801ea7f398358a849ab264ed9b5afbb14a29402a"
+   "bytes": 1711612,
+   "sha256": "f3394f55e0026d27902beb0ee32477dcecd2363bbdcfa19c32c0f7ae6d4bf6f3"
   }
  }
 }
