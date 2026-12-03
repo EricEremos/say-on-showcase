@@ -15,12 +15,12 @@
    "sha256": "3430d6396c0bb7931aa6fe6d26217ce5e893ddb64b8ec5c8a958c13b0ee0c00c"
   },
   "say-on-film-20261203-9x16.mp4": {
-   "bytes": 7999162,
-   "sha256": "d14574aa6b1a96aabe52e7f4207af848cd8b7bb37b300af9ad4e48437ea8a947"
+   "bytes": 7648699,
+   "sha256": "001b9b08ccbc8a01fb462b89d0a7c124256913d8510bbcb9d76b7fa8e5459a49"
   },
   "say-on-film-20261203.mp4": {
-   "bytes": 7550009,
-   "sha256": "c72c5f518fc885275602f053b8c5e7aa7f1dca6df07fac686d352cdb2e67e284"
+   "bytes": 7116624,
+   "sha256": "dfa12c120b1e70e72c0a83eb78d34f0dca88a8fee712e3d89582a4decc20c3f0"
   },
   "say-on-hero-20261203.png": {
    "bytes": 291359,
@@ -35,8 +35,8 @@
    "sha256": "96176834a7007674a0ac44b907ad76fc0f170a5bf2273814519b24637545ecab"
   },
   "say-on-teaser-20261203.gif": {
-   "bytes": 5675017,
-   "sha256": "0036e7abd09bd837f05e2b7c0e88467d2d6524c03cdcb99fd135d9bcc01c58db"
+   "bytes": 5512795,
+   "sha256": "eaa76a6bbd223592894cafdda9bb745cfb78a46ec0c191afa0d86f9a0a3373ba"
   }
  }
 }
