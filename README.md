@@ -28,12 +28,12 @@ The two choices are illustrated with 120 objects in all. When the count appears,
 
 ## The thought behind the table
 
-The linen surface, film prints and illustrated choices give each round something to gather around. Synchronised turns keep the group on the same question; hidden votes let each person choose before seeing the room's answer. I designed Say-On in Figma and built it with React and Supabase Realtime.
+The linen surface, film prints and illustrated choices give each round something to gather around. Synchronised turns keep the group on the same question; hidden votes let each person choose before seeing the room's answer. I designed and built Say-On.
 
 <details>
 <summary>About the film and the pictures</summary>
 
-Every screen on this page is Say-On's own interface from its newest code (17 November 2026), run on this Mac with no backend connected: the lobby and room sheet as the app draws them, and its own game table rendered with the sample room the project uses for design checks. No live room was opened and no player data is shown. The film adds the paper ground, the type, a cursor and amber rings; its sound is synthesized for this film. Rendered 3 December 2026. The source code is private.
+Every screen on this page is Say-On's own interface from its newest version (17 November 2026), shown with a sample room. No live room was opened and no player data is shown. The film adds the paper ground, the type, a cursor and amber rings; its sound is synthesized for this film. Rendered 3 December 2026.
 
 </details>
 
